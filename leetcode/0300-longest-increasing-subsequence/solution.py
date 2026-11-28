@@ -1,4 +1,4 @@
-# Runtime: 1998 ms
+# Runtime: 2312 ms
 # Memory: 12.4 MB
 
 class Solution(object):
