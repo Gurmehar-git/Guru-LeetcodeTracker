@@ -13,11 +13,11 @@
   ],
   "companyTags": [],
   "language": "python",
-  "runtime": "2300 ms",
-  "memory": "12.7 MB",
-  "submissionId": "2207291476",
-  "acceptedAt": "2026-12-01T15:46:38.239Z",
-  "updatedAt": "2026-12-01T15:46:39.098Z",
+  "runtime": "2248 ms",
+  "memory": "12.6 MB",
+  "submissionId": "2208206593",
+  "acceptedAt": "2026-12-02T20:40:50.727Z",
+  "updatedAt": "2026-12-02T20:40:52.224Z",
   "url": "https://leetcode.com/problems/longest-increasing-subsequence/",
-  "version": 6
+  "version": 7
 }

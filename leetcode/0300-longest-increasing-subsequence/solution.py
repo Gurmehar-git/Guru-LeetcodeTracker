@@ -1,5 +1,5 @@
-# Runtime: 2300 ms
-# Memory: 12.7 MB
+# Runtime: 2248 ms
+# Memory: 12.6 MB
 
 class Solution(object):
     def lengthOfLIS(self, nums):
